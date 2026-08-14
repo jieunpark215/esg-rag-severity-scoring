@@ -34,6 +34,8 @@ An ESG issue analysis system that automatically collects ESG-related news and co
 <p align="center">
 <img src="images/dashboard2.png" width="900">
 </p>
+<img src="images/dashboard3.png" width="900">
+</p>
 
 ---
 
