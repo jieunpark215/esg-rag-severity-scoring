@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+openai
+python-dateutil
+requests
+beautifulsoup4
+tqdm
+pdfminer.six
+lxml
+certifi
