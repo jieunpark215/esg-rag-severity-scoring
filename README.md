@@ -1,64 +1,67 @@
-# ESG Issue Analysis using RAG & LLM
+# RAG & LLM 기반 ESG 이슈 분석 시스템
 
-An ESG issue analysis system that automatically collects ESG-related news and corporate disclosures, retrieves relevant documents using RAG, and analyzes ESG risks using Large Language Models (LLMs).
+ESG 관련 뉴스와 기업 공시를 자동으로 수집하고, RAG(Retrieval-Augmented Generation)를 통해 관련 문서를 검색한 뒤, 대규모 언어 모델(LLM)을 활용하여 ESG 이슈와 위험도를 분석하는 시스템입니다.
 
 ---
 
-## Technologies
+## 사용 기술
 
-| Category | Technologies |
+| 구분 | 기술 |
 | --- | --- |
-| Language | Python |
-| Data Collection | Naver News Open API, DART Open API |
-| Data Processing | Pandas |
-| Embedding | Sentence Transformers |
-| Vector Search | FAISS |
+| 언어 | Python |
+| 데이터 수집 | 네이버 뉴스 Open API, OpenDART API |
+| 데이터 처리 | Pandas |
+| 임베딩 | Sentence Transformers |
+| 벡터 검색 | FAISS |
 | LLM | OpenAI GPT-4o mini |
-| Visualization | Streamlit |
+| 시각화 | Streamlit |
 
 ---
 
-## Overview
+## 분석 결과
 
-### System Architecture
+### 시스템 아키텍처
 
 <p align="center">
 <img src="images/system_architecture.png" width="900">
 </p>
 
-### Dashboard
+### 대시보드
 
 <p align="center">
 <img src="images/dashboard1.png" width="900">
 </p>
+
 <p align="center">
 <img src="images/dashboard2.png" width="900">
 </p>
+
+<p align="center">
 <img src="images/dashboard3.png" width="900">
 </p>
 
 ---
 
-## Motivation
+## 프로젝트 목적
 
-This project was developed to automate ESG issue analysis by integrating corporate disclosures and news articles into a unified retrieval pipeline.
+본 프로젝트는 ESG 관련 뉴스와 기업 공시를 하나의 검색 파이프라인으로 통합하여 ESG 이슈 분석을 자동화하기 위해 개발되었습니다.
 
-By combining Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs), the system retrieves relevant documents, classifies ESG issues, and quantifies ESG risk through a severity scoring framework.
+RAG(Retrieval-Augmented Generation)와 대규모 언어 모델(LLM)을 결합하여 관련 문서를 검색하고, ESG 이슈를 분류하며, 심각도(Severity Score)를 정량적으로 평가할 수 있도록 구현했습니다.
 
 ---
 
-## Author
+## 만든 사람
 
-**Jieun Park**
+**박지은**
 
 - GitHub: https://github.com/jieunpark215
-- Blog: https://velog.io/@parkjieun
+- Velog: https://velog.io/@parkjieun
 
 ---
 
-## Acknowledgements
+## 참고 자료
 
-- Naver News Open API
+- 네이버 뉴스 Open API
 - OpenDART API
 - Streamlit
 - Sentence Transformers
